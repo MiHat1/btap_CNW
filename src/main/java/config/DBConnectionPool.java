@@ -25,7 +25,7 @@ public final class DBConnectionPool {
         String port = getEnv("DB_PORT", "3306");
         String dbName = getEnv("DB_NAME", "english_hub");
         String user = getEnv("DB_USER", "root");
-        String password = getEnv("DB_PASSWORD", "minhnhatnn23N@");
+        String password = getEnv("DB_PASSWORD", "");
 
         int maxPoolSize = getIntEnv("DB_POOL_MAX_SIZE", 20);
         int minIdle = getIntEnv("DB_POOL_MIN_IDLE", 5);

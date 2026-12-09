@@ -1,0 +1,10 @@
+.git
+.settings
+.classpath
+.project
+build
+database
+nginx
+*.md
+.env
+.env.*
