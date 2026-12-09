@@ -1,0 +1,21 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+build/
+target/
+*.class
+*.war
+*.ear
+
+# Eclipse / IDE metadata (optional, uncomment if you want to ignore)
+# .settings/
+# .classpath
+# .project
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
