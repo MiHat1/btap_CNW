@@ -4,11 +4,14 @@
 -- Charset: utf8mb4 (Full support for IPA, English, Vietnamese)
 -- ============================================================================
 
+SET NAMES utf8mb4;
+
 CREATE DATABASE IF NOT EXISTS english_hub
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
 USE english_hub;
+SET NAMES utf8mb4;
 
 -- 1. Users Table
 CREATE TABLE IF NOT EXISTS users (
